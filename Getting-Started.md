@@ -58,6 +58,7 @@ function Wel(props){
 Regular HTML | JSX 
 ---| ---|
 `class` | `className`
+`onclick` | `onClick`
 
 
 ***
