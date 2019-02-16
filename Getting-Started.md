@@ -1,9 +1,10 @@
 ## [React Official Doc](https://reactjs.org/docs)
 ***
 ### How react works:
-<tbt>
-<img src='https://i.postimg.cc/8CFCB2Kp/re.jpg'/>
-<tbt>
+
+<kbd>
+<img src='https://i.postimg.cc/8CFCB2Kp/re.jpg'>
+</kbd>
 
 **HTML div (index.html)**
 ```html
