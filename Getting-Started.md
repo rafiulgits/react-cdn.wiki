@@ -1,12 +1,59 @@
 ## [React Official Doc](https://reactjs.org/docs)
+***
+### How react works:
+<tbt>
+<img src='https://i.postimg.cc/8CFCB2Kp/re.jpg'/>
+<tbt>
 
-## React has two types of components:
- * ### Class Component
- * ### Functional Componet
-### `Component name must start with Capital letter`
+**HTML div (index.html)**
+```html
+<div id="App">
+		
+</div>
+```
+
+**define the element (index.js)**
+```js
+const element = <h1>Hello World</h1>;
+```
+
+**ReactDOM rendering (index.js)**
+```js
+ReactDOM.render(element , document.getElementById('App'));
+```
+***
+
+**React has two types of components:**
+ * Class Component
+ * Functional Component
+
+**_Component name must start with capital letter_**
+
+#### class component:
+class component has an interface function `render()`
+```js
+class C extends React.Component {
+	// interface method
+	render() {
+		return (
+			<div>
+				<h4>rendering from class component</h4>
+			</div>
+		);
+	}
+}
+```
+
+
+#### functional component:
+```js
+function Wel(props){
+	return <h4>renderinig from funcational componet</h4>;
+}
+```
 
 ***
-## HTML attributes change in React JS file
+#### HTML attributes change in React JS file
 Regular HTML | JSX 
 ---| ---|
 `class` | `className`
