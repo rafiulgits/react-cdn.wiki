@@ -111,23 +111,25 @@ const ele = <h4>rendering from another constant element</h4>;
 /*
 	collection of element that should render on webpage
 */
-const element = (
-	<div>
-		<h3>{greeting(me)}</h3>
-		<h4>{new Date().toLocaleString()} </h4>
-		<C/>
-		<Wel/>
-		{fo()}
-		{ele}
-		<button className='btn btn-success'>Bootstrap Button</button>
-	</div>
-);
+
 
 
 /*
 	function for ReactDOM
 */
 function App(){
+	const element = (
+		<div>
+			<h3>{greeting(me)}</h3>
+			<h4>{new Date().toLocaleString()} </h4>
+			<C/>
+			<Wel/>
+			{fo()}
+			{ele}
+			<button className='btn btn-success'>Bootstrap Button</button>
+		</div>
+	);
+	
 	ReactDOM.render(element , document.getElementById('App'));
 }
 
