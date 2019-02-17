@@ -16,4 +16,6 @@ How react handle events in different approach. Also has a little bit concept abo
 #### [REST API and Listing](https://github.com/rafiulgits/react-cdn/wiki/REST-API-and-Listing)
 How to load json raw data using REST API call, setup the data as a list and render the items.
 ***
-
+#### [Life Cycle and Methods ](https://github.com/rafiulgits/react-cdn/wiki/Life-Cycle-and-Methods)
+React class component life cycle methods and their flow
+***
