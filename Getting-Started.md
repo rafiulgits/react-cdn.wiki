@@ -54,11 +54,11 @@ function Wel(props){
 ```
 
 ***
-#### HTML attributes change in React JS file
+#### HTML attributes and tags changed in React JS file
 Regular HTML | JSX 
 ---| ---|
-`class` | `className`
-`onclick` | `onClick`
+attribute `class` | attribute `className`
+composite word(eg): `onclick`, `onsubmit` | composite word(eg): `onClick` `onSubmit`
 no closing tags (eg): `<br>`, `<input>`| no closing tags (eg): `<br/>`, `<input/>`
 
 
