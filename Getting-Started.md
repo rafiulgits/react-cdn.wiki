@@ -59,6 +59,7 @@ Regular HTML | JSX
 ---| ---|
 `class` | `className`
 `onclick` | `onClick`
+no closing tags (eg): `<br>`, `<input>`| no closing tags (eg): `<br/>`, `<input/>`
 
 
 ***
