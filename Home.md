@@ -19,3 +19,6 @@ How to load json raw data using REST API call, setup the data as a list and rend
 #### [Life Cycle and Methods ](https://github.com/rafiulgits/react-cdn/wiki/Life-Cycle-and-Methods)
 React class component life cycle methods and their flow
 ***
+#### [Form Handling](https://github.com/rafiulgits/react-cdn/wiki/Form-Handling)
+How to set value and collect the value from the form input block and handling the form submission.
+***
